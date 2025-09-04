@@ -33,7 +33,6 @@ int main(){
     CANFD my_CANFD;
 
     bool zort = my_CANFD.CreateSocket("FurkanSocket","Aleyna",false,true);
-    std::cout<<" return deger"<< zort<<std::endl;
 
     for(auto x: CANFD::m_msocket_map){
         std::cout<<"map"<<x.first<<" "<<x.second<<std::endl;
@@ -45,7 +44,6 @@ int main(){
     my_CANFD.ListenSocket("FurkanSocket",ListeningTry);
     my_CANFD.SendMessage("FurkanSocket",0x12,4,data);
 
-    std::cout<<"Bu da benim Debug laaan"<<std::endl;
     while(1){
 
     };
